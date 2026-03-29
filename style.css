@@ -1,0 +1,257 @@
+.desktop-1,
+.desktop-1 * {
+  box-sizing: border-box;
+}
+.desktop-1 {
+  background: #ffffff;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px;
+  height: 1024px;
+  position: relative;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.frame-1 {
+  width: 1440px;
+  height: 56px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+.hotline-0855171040 {
+  color: #000000;
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: 263px;
+  top: 28px;
+  width: 80px;
+  height: 24px;
+}
+.hotline-0855171040-span {
+  font-family: "Inter-Regular", sans-serif;
+}
+.hotline-0855171040-span2 {
+  font-family: "Inter-Bold", sans-serif;
+  font-weight: 700;
+}
+.ringer-volume {
+  width: 31px;
+  height: 27px;
+  position: absolute;
+  left: 221px;
+  top: 32px;
+  object-fit: cover;
+}
+.vi-t-nam-vnd {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: 935px;
+  top: 37px;
+  width: 92px;
+  height: 19px;
+}
+.play {
+  width: 52px;
+  height: 13px;
+  position: absolute;
+  left: 1036.04px;
+  top: 19.01px;
+  transform-origin: 0 0;
+  transform: rotate(90.041deg) scale(1, 1);
+  object-fit: cover;
+}
+._0 {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  position: absolute;
+  left: 1262px;
+  top: 37px;
+  width: 17px;
+  height: 7px;
+}
+.image-1 {
+  width: 94px;
+  height: 95px;
+  position: absolute;
+  left: 673px;
+  top: -3px;
+  object-fit: cover;
+  aspect-ratio: 94/95;
+}
+.user-male {
+  width: 21px;
+  height: 21px;
+  position: absolute;
+  left: 1154px;
+  top: 27px;
+  object-fit: cover;
+}
+.frame-2 {
+  background: #ed0000;
+  width: 1440px;
+  height: 36px;
+  position: absolute;
+  left: 5px;
+  top: 80px;
+  overflow: hidden;
+}
+.trang-ch {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  left: 252px;
+  top: 9px;
+  width: 74px;
+  height: 18px;
+}
+.c-a-h-ng {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  left: 349px;
+  top: 11px;
+  width: 61px;
+  height: 13px;
+}
+.s-n-ph-m {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  left: 446px;
+  top: 12px;
+  width: 67px;
+  height: 9px;
+}
+.vans-knu-skool-2-000-000-vnd-buy-now {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 146px;
+  top: 685px;
+  width: 183px;
+  height: 93px;
+}
+.nike-air-force-1-white-black-2-000-000-vnd-buy-now {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 528px;
+  top: 683px;
+  width: 192px;
+  height: 90px;
+}
+.converse-chuck-1970-s-1-600-000-vnd-buy-now {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 821px;
+  top: 685px;
+  width: 235px;
+}
+.timberland-8-000-000-vnd-buy-now {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 1121px;
+  top: 695px;
+  width: 214px;
+  height: 57px;
+}
+.t-shoes-s-n-ph-m-h-tr-k-t-n-i-gi-y-cho-gi-y-sneaker-ch-nh-s-ch-facebook-ng-i-ch-t-gi-y-th-thao-i-tr-instagram-phong-c-ch-gi-y-nam-b-o-h-nh-tik-tok-t-i-gi-n-gi-y-n-faq-email-2026-dat-shoes-all-rights-reserved {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 502px;
+  top: 822px;
+  width: 908px;
+  height: 157px;
+}
+.image-7 {
+  width: 262px;
+  height: 238px;
+  position: absolute;
+  left: 329px;
+  top: 794px;
+  object-fit: cover;
+}
+.image-2 {
+  width: 617px;
+  height: 371px;
+  position: absolute;
+  left: 419px;
+  top: 116px;
+  object-fit: cover;
+  aspect-ratio: 617/371;
+}
+.rectangle {
+  width: 179px;
+  height: 137px;
+  position: absolute;
+  left: 161px;
+  top: 551px;
+  object-fit: cover;
+  aspect-ratio: 179/137;
+}
+.image-6 {
+  width: 210px;
+  height: 115px;
+  position: absolute;
+  left: 497px;
+  top: 553px;
+  object-fit: cover;
+  aspect-ratio: 210/115;
+}
+.rectangle2 {
+  width: 137px;
+  height: 137px;
+  position: absolute;
+  left: 864px;
+  top: 551px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.image-5 {
+  width: 172px;
+  height: 137px;
+  position: absolute;
+  left: 1158px;
+  top: 531px;
+  object-fit: cover;
+  aspect-ratio: 172/137;
+}
